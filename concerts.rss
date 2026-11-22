@@ -7,7 +7,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 15 Nov 2026 16:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 16:51:54 +0000</lastBuildDate>
+    <item>
+      <title>The Hives @ Festivalpark Werchter in Werchter, Belgium on 2027-06-19</title>
+      <link>https://www.ticketmaster.be/event/werchter-parklife-2027-tickets/828519581</link>
+      <description>A concert by The Hives is scheduled for 2027-06-19 at Festivalpark Werchter.</description>
+      <guid isPermaLink="false">tm:Z698xZG2Z1kOIf_pv</guid>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Hives @ Valbyparken in København SV, Denmark on 2027-06-15</title>
+      <link>https://www.ticketmaster.dk/event/foo-fighters-take-cover-tour-2027-tickets/1602572671?language=en-us</link>
+      <description>A concert by The Hives is scheduled for 2027-06-15 at Valbyparken.</description>
+      <guid isPermaLink="false">tm:Z698xZC4Z16vbe4w_s</guid>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>The Hives @ Helsinki Olympic Stadium in Helsinki, Finland on 2027-06-12</title>
+      <link>https://www.ticketmaster.fi/event/foo-fighters-take-cover-tour-2027-tickets/957011023?language=en-us</link>
+      <description>A concert by The Hives is scheduled for 2027-06-12 at Helsinki Olympic Stadium.</description>
+      <guid isPermaLink="false">tm:Z698xZ8KZ1kP9ZoZN</guid>
+      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Tame Impala @ Festivalpark Werchter in Werchter, Belgium on 2027-07-04</title>
       <link>https://www.ticketmaster.be/event/rock-werchter-2027-%7C-two-day-ticket-saturday-sunday-tickets/890118999</link>
@@ -167,13 +188,6 @@
       <link>https://www.ticketmaster.ie/1000mods-limerick-city-22-11-2026/event/18006453AE66C63B</link>
       <description>A concert by 1000mods is scheduled for 2026-11-22 at Dolans Warehouse.</description>
       <guid isPermaLink="false">tm:1AbZkoKGkem_ibD</guid>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1000mods @ Whelans in Dublin, Ireland on 2026-11-20</title>
-      <link>https://www.ticketmaster.ie/1000mods-dublin-20-11-2026/event/1800644B7DC93195</link>
-      <description>A concert by 1000mods is scheduled for 2026-11-20 at Whelans.</description>
-      <guid isPermaLink="false">tm:1AvOZ_7GkcWwKk4</guid>
       <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
