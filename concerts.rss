@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 16:51:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:24:37 +0000</lastBuildDate>
     <item>
       <title>The Hives @ Festivalpark Werchter in Werchter, Belgium on 2027-06-19</title>
       <link>https://www.ticketmaster.be/event/werchter-parklife-2027-tickets/828519581</link>
@@ -181,13 +181,6 @@
       <link>https://www.ticketmaster.pl/event/nouvelle-vague-a-date-with-depeche-mode-hedone-tickets/1341566580?language=en-us</link>
       <description>A concert by Nouvelle Vague is scheduled for 2027-01-30 at Proxima.</description>
       <guid isPermaLink="false">tm:Z698xZQpZ16vuv4JpZ</guid>
-      <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1000mods @ Dolans Warehouse in Limerick City, Ireland on 2026-11-22</title>
-      <link>https://www.ticketmaster.ie/1000mods-limerick-city-22-11-2026/event/18006453AE66C63B</link>
-      <description>A concert by 1000mods is scheduled for 2026-11-22 at Dolans Warehouse.</description>
-      <guid isPermaLink="false">tm:1AbZkoKGkem_ibD</guid>
       <pubDate>Wed, 14 Oct 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
